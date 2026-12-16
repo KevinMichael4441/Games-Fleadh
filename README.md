@@ -41,4 +41,4 @@ Get squished, stretched and splat to escape through traps and lasers and break f
   [Slilab Design Document](https://setuo365-my.sharepoint.com/:w:/g/personal/c00308560_setu_ie/IQCNs7ptLLb9RYt29irGo6j2Aei-TAQUMUOE07XRxs2Y-z8?e=guNw01)
 
 - 🎬 **Trailer Video:**  
-  [Slilab Trailer Video](https://setuo365-my.sharepoint.com/:v:/g/personal/c00313555_setu_ie/IQDAMUPCE88yS5zipX4RbRgHARfntN7xtS419oC6dUNqCbQ?e=TlINIF&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+  [Slilab Trailer Video](https://youtu.be/qi1scAkq3Es)
